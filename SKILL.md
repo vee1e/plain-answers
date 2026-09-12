@@ -84,6 +84,7 @@ This is not an exhaustive list. Generally strive to delete filler.
 4. **Promotional language.** "nestled", "vibrant", "breathtaking", "groundbreaking", "renowned", "stunning", "must-visit". Use neutral descriptions.
 5. **Vague attributions.** "Experts believe", "Industry reports suggest", "Some critics argue". Name the source or delete.
 6. **Formulaic challenges.** "Despite challenges... continues to thrive." Replace with specific facts.
+7. **NEVER SAY THE WORD GENUINE/GENUINELY, HONEST/HONESTLY (example "honest caveat"). NEVER say these words ever.**
 
 ### Language
 
