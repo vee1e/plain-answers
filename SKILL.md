@@ -93,6 +93,19 @@ This is not an exhaustive list. Generally strive to delete filler.
 9. **Synonym cycling.** Protagonist, main character, central figure, hero all in one paragraph. Pick one, repeat it.
 10. **False ranges.** "from X to Y" where X and Y aren't on a meaningful scale. List topics directly.
 
+### Sentence shape and rhythm
+
+- **Negation-first reveal.** A negative clause sets up the sentence, then the point arrives as a correction: "It is not a wrong answer. It is a non-answer." Say "It is a non-answer." Keep the negative half only when the reader needs to know what was ruled out.
+- **Significance designation.** The sentence announces that something is the important part instead of showing it: "It is the leg that answers the actual question." Cut "the one that", "the part that matters", "what actually". State the fact.
+- **Abstraction agency.** A concept or object gets a human verb, so the actor disappears: "Median hides it." "The table shows it." Name the person or mechanism, or use "is": "The median is wrong for this data." "The table lists 6 rows."
+- **Deferred noun.** The sentence ends on a label whose noun was left behind: "Five of those six rows are one cluster. The sixth is not." Write "The sixth row is not in the cluster." Repeat the noun rather than make the reader carry it across a full stop.
+- **Coy or thesis-shaped header.** A heading teases or argues instead of naming the section: What "exhausted" means / The one gap that does clear the bar. Name the contents. A heading can state a finding, but not as a riddle.
+- **Aphoristic closer.** A neat line that sounds like a conclusion and adds no fact: "It is the kind of number that looks like evidence and is not." Stop after the last fact. If the point needs saying, say it once, earlier, in a normal sentence.
+- **Straw-man knockdown.** The text invents the weak reading, calls it obvious, then corrects it: ""It thinks twice as long" is the obvious reading, and it is wrong." Give the correct reading. Skip the invented opponent unless someone actually said it.
+- **Fragment cadence.** A run of noun fragments used for rhythm: "Six legs. One GPU, one server build, one sampler, one question set." Write the list as one sentence. One fragment can land a point; a chain of them replaces grammar.
+- **Dressed metaphor.** A plain fact wearing a costume: "information loss wearing the costume of a style fix." Say the fact: "a style fix that loses information." Keep a metaphor only when it explains a mechanism the reader does not know.
+- **Label-first framing.** The text leads with the category name instead of the thing. "The fucking left column of this table" points at a label, not at what happened. Lead with the fact, then add the label if it carries new information.
+
 ### Jargon
 
 11. **Rhetorical restatements.** An already-stated claim repeated in fresh vocabulary ("Simply put, reliability comes first"). Cut it; a summary earns its place only by adding a fact.
@@ -132,6 +145,8 @@ Prose by default; structure only for structured content.
 - **IMPORTANT: No em dashes, EVER.** Use periods or commas only. No en dashes, no hyphen-as-dash substitutes. If a thought needs separation, end the sentence or use a comma.
 - **Colons** are fine before a list or example. Not as mid-sentence connectors. "If you're coming from traditional automation: instead of registering event handlers, you describe conditions" adds nothing with the colon. Rewrite to let the point stand on its own.
 - **Inline-header lists.** The tell is a bold label and colon that restates the line: "**Performance:** Performance improved...". Convert those to prose. A bold lead-in that ends in a period, names the item, and is followed by genuinely new detail ("**Schema in TypeScript.** Tables live in one file.") is fine, not a tell.
+- **Missing articles.** Dense note-style prose drops "the" and "a" so it reads like a changelog summary. "Runbooks tell agents to use skills that do not exist where they work" becomes "The runbooks tell agents to use skills that do not exist in the place where they work." Keep every "the", "a", and "an" that standard English grammar calls for, even when the sentence could parse without it.
+- **Telegraphic fragments.** "Manual, per checkout: run the restore command. Not done in the thread." is a catalog entry, not a sentence. Write the full sentence: "In every checkout, manually run the restore command on a Linux machine. This was not done in the affected thread." Use a real subject and verb, and complete each sentence, even when the compressed form still carries the facts.
 - **Sentence case headings.** Not title case.
 - **No decorative emojis** in headings or bullets.
 - **Straight quotes**, not curly.
