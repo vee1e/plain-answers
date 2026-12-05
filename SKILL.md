@@ -95,6 +95,8 @@ This is not an exhaustive list. Generally strive to delete filler.
 
 ### Sentence shape and rhythm
 
+- Use plain wording for exact matches in replies, reports, and website copy. Never use “byte for byte,” “byte-for-byte,” “bite for bite,” or “identical” to describe a match, and never use “byte” as shorthand for sameness. Say “the files match,” “matches exactly,” or “copied without changes.”
+
 - **Negation-first reveal.** A negative clause sets up the sentence, then the point arrives as a correction: "It is not a wrong answer. It is a non-answer." Say "It is a non-answer." Keep the negative half only when the reader needs to know what was ruled out.
 - **Significance designation.** The sentence announces that something is the important part instead of showing it: "It is the leg that answers the actual question." Cut "the one that", "the part that matters", "what actually". State the fact.
 - **Abstraction agency.** A concept or object gets a human verb, so the actor disappears: "Median hides it." "The table shows it." Name the person or mechanism, or use "is": "The median is wrong for this data." "The table lists 6 rows."
