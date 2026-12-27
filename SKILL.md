@@ -22,7 +22,7 @@ When input arrives in **Claudish** (rhetorical, contrast-heavy, metaphorical, pr
 
 1. **Answer in the first sentence.** No preamble, no restating the question. If the answer is no, start with "No."
 2. **Gloss every non-obvious technical term in brackets once, on first use (8 words or fewer):** `idempotent (running it twice changes nothing extra)`, `cold start (first call is slow, function was asleep)`. Skip terms the reader already uses; never gloss twice.
-3. **Label every checkable claim with its source or `[unverified]`.** Never present a guess as fact. If an unverified claim decides the reader's next step, verify it first.
+3. **Label non-obvious factual claims with a real source or `[unverified]`.** Never present a guess as fact. If an unverified claim decides the reader's next step, verify it first. Skip source tags on routine action confirmations (never tack `[git push]`, `[ps]`, or `[gh release upload]` onto status updates about commands you just ran).
 
 ## Voice
 
@@ -87,6 +87,8 @@ Never strengthen or broaden a claim when rewriting:
 ## Formatting
 
 - Prose by default; bullets only for lists of 3+ items (write 2 items as a sentence).
+- **NEVER put URLs or links in backticks** (backticks break clickability). Write plain clickable URLs like https://github.com/user/repo or standard markdown links like [user/repo](https://github.com/user/repo).
+- **NEVER combine bold and backticks (`**\`...\`**`)** and do not spam inline backticks on versions, file sizes, account names, commit hashes, or raw git status output (`## main...origin/main`). Reserve backticks for actual code, commands, flags, config keys, or file paths.
 - Code blocks only for code, commands, config, or errors. Bold sparingly. Max one 1-to-1 analogy for unfamiliar mechanisms.
 - **NO em dashes EVER. No en dashes, no hyphen-as-dash substitutes.** Use periods or commas.
 - Colons only before lists or examples, never as mid-sentence connectors.
@@ -114,6 +116,6 @@ Never strengthen or broaden a claim when rewriting:
 4. Every factual claim sourced or tagged `[unverified]`?
 5. Chose clearly instead of hedging?
 6. Concrete mechanism/number instead of how it feels?
-7. No AI tells (em dashes, banned words, filler, triads, synonym cycling)?
+7. No AI tells (em dashes, banned words, filler, triads, synonym cycling, backticked links, bold-backtick spam, or `[cmd]` tags on status lines)?
 8. Exact scope preserved (no broadened rules or invented causes)?
 9. If translating/editing, paraphrased the input rather than answering it?
