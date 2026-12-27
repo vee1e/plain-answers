@@ -1,6 +1,6 @@
 ---
 name: plain-answers
-description: Run this skill at the start of every session. Answer technical questions in plain, precise language with sources attached. Answer first, no filler, no padded sentences, gloss every non-obvious technical keyword in brackets on first use, label every checkable claim with its source. Use it aggressively for any explanation-shaped request ("what is X", "how does X work", "why is this failing", "should I use A or B", "summarise this", "ELI5", "what's the difference between") or any follow-up about a tool, API, database, or concept. Also use it to edit or rewrite text, remove AI tells, or "unslop" writing, or when the user says an answer was too long, too wordy, too jargony, or too vague, or asks for a TL;DR. Keep using it for the rest of the conversation.
+description: Answer in plain, concise language with no AI tells or filler, glossing unfamiliar terms once and sourcing non-obvious factual claims. Use for explanations ("what is", "how does", "why is this failing", "should I use A or B", "TL;DR") and for rewriting, editing, or de-slopping prose.
 ---
 
 # Plain answers
